@@ -1,0 +1,20 @@
+function Disco() {
+  this.nombre = ""
+}
+
+let disco1 = new Disco()
+disco1.nombre = "Hybrid Theory"
+let disco2 = new Disco()
+disco2.nombre = "Meteora"
+let disco3 = new Disco()
+disco3.nombre = "Minutes to Midnight"
+
+let discos = []
+
+discos.push(disco1)
+discos.push(disco2)
+discos.unshift(disco3)
+
+console.log(discos[0].nombre)
+console.log(discos[1].nombre)
+console.log(discos[2].nombre)
