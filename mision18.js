@@ -16,12 +16,12 @@ discos.push(disco2)
 discos.push(disco3)
 
 
-function mostrarDiscos(array) {
+function mostrarDiscosInverso(array) {
 
-  for (let i = 0; i < array.length; i++) {
+  for (let i = array.length - 1; i >= 0; i--) {
       console.log(array[i].nombre);
   }
 }
 
-mostrarDiscos(discos)
+mostrarDiscosInverso(discos)
 
